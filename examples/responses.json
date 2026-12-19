@@ -1,0 +1,12 @@
+{
+  "first": {
+    "decision": "yes",
+    "object": "laptop",
+    "evidence": "visible physical keyboard"
+  },
+  "second": {
+    "decision": "yes",
+    "object": "computer",
+    "evidence": "hardware dominates frame"
+  }
+}
